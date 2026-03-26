@@ -1,0 +1,32 @@
+body { 
+    margin: 0; 
+    background: radial-gradient(circle, #000b1a 0%, #000000 100%); 
+    overflow: hidden; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#ui-layer { 
+    position: absolute; 
+    bottom: 40px; 
+    width: 100%; 
+    text-align: center; 
+    z-index: 100;
+}
+
+input { 
+    background: rgba(0, 10, 20, 0.8); 
+    border: 1px solid #00f3ff; 
+    border-radius: 30px;
+    color: #fff; 
+    padding: 15px 25px; 
+    width: 400px; 
+    outline: none;
+    font-size: 16px;
+    box-shadow: 0 0 20px rgba(0, 243, 255, 0.3);
+    transition: 0.3s;
+}
+
+input:focus {
+    box-shadow: 0 0 40px rgba(0, 243, 255, 0.6);
+    width: 450px;
+}
